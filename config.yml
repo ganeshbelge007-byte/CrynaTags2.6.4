@@ -1,0 +1,23 @@
+settings:
+  tag-after-player-name: true
+  # Player scoreboard suffix is used for the nametag and tab list.
+  max-tag-length: 32
+  require-tag-permission: false
+  permission-format: 'crynatags.tag.{tag}'
+messages:
+  prefix: '<gradient:#00D4FF:#8A2BE2><bold>CrynaTags</bold></gradient> <dark_gray>»</dark_gray> '
+  no-permission: '<red>You do not have permission.'
+  player-only: '<red>This command can only be used by a player.'
+  usage: '<yellow>Usage: /crynatags <create|delete|set|apply|remove|list|reload>'
+  created: '<green>Created tag <white>{tag}<green>.'
+  deleted: '<green>Deleted tag <white>{tag}<green>.'
+  applied: '<green>Applied tag <white>{tag}<green> to <white>{player}<green>.'
+  removed: '<green>Removed tag from <white>{player}<green>.'
+  not-found: '<red>Tag not found: <white>{tag}'
+  reloaded: '<green>Configuration and tags reloaded.'
+  list: '<aqua>Available tags: <white>{tags}'
+tags:
+  owner:
+    display: '<gradient:#FFD700:#FF8C00><bold>OWNER</bold></gradient>'
+  vip:
+    display: '<gradient:#00FFAA:#00AAFF>VIP</gradient>'

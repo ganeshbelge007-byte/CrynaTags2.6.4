@@ -1,0 +1,17 @@
+name: CrynaTags
+version: 1.0.0
+main: com.cryna.tags.CrynaTags
+api-version: '1.21'
+author: Cryna
+softdepend: [LuckPerms, PlaceholderAPI, packetevents]
+commands:
+  crynatags:
+    description: Main CrynaTags management command
+    usage: /crynatags <create|delete|set|apply|remove|list|reload>
+    aliases: [ctags, ctag]
+  tags:
+    description: View and apply available tags
+    usage: /tags [apply <tag>]
+permissions:
+  crynatags.admin: {default: op}
+  crynatags.use: {default: true}
